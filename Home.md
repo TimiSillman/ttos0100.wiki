@@ -14,7 +14,7 @@ Tämä on harjoitustyön etusivu
 
 * TimiSillman / k8353
 * Versionumero 0.1
-* [Linkki vaatimusmäärittelyyn]()
+* [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
 
 
 
