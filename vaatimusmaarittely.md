@@ -76,7 +76,7 @@ qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non
 incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
 quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
 
-![](https://i.imgur.com/oTG41Vw.png)
+![SidosryhmäKartta](https://i.imgur.com/oTG41Vw.png)
 
 ## Asiakaspolku (Customer Journey)
 
