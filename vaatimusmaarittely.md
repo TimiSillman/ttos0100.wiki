@@ -69,6 +69,8 @@ Tuulikki on liian pirteä opettaja, jota kaikki vihaa. Tuulikki kuitenkin rakast
 
 ![Asiakaspolku](http://i.imgur.com/eG2ibu1.png)
 
+## Yleiset käyttötapaukset (General Use Cases)
+
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
 
@@ -96,10 +98,6 @@ Tuulikki on liian pirteä opettaja, jota kaikki vihaa. Tuulikki kuitenkin rakast
 | GENREQ006 |  |  | ?? | 
 
 
-
-
-
-## Yleiset käyttötapaukset (General Use Cases)
 
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
