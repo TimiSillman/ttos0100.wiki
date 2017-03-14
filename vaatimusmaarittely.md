@@ -19,36 +19,55 @@
 
 ## Johdatus
 
-
-
+Karo antoi meille tehtäväksi suunnitella vaatimukset opsikelija päätötyö arvionti järjestelmään. Hän on tehnyt pienen esimerkki sivuston, jossa selitti sivun toiminnan. Tällä pyritään automatisoimaa päättötyö arvostelun paperi sodan.
 
 ### Palvelukuvaus
 
- 
-
-### Vaatimusmäärittelytyön tilaaja
-
-
-
-### Vaatimusmäärittelyn toimittaja
-
-
+Automatisoitu järjestelmä jossa arvioidaan päättötyö opettajien, opiskelijan ja vertaisarvioijan mukaan. Enismmäiseksi tämä päättötyö menee sähöpostitse ensimmäiselle opettajalle, joka tarkistaa raportin ja antaa neuvoja kunnes raportti on valmis seuraavalle opettajalle luettavaksi ja vertaisarvioijalle. Kaikkien luettua sähköposti ohjaa arvioijan arviointi lomakkeeseen, jossa annetaan arvio päättötyöstä ja saadaan tulostettua paperilla arvionti sekä päättötyö.
 
 ## Asiakastarina
 
+Opiskelija aloittaa päättötyön ja alkaa työstämään raporttia jonka hän syöttää järjestelmään. Päättötyön koulutusvastaava huomaa ja tarkistaa tilanteen. Tästä hän voi huomata vikoja ja antaa opiskelijalle "tämä on ihan surkea kohta korjaa tämä". Opiskelija saa sähköpostiin korjaus ehdotuksen ja korjaa sen. Opiskelija jatkaa työstämistä hiki hatussa ja luulee olevansa valmis. Opettajalta kuitenkin tulee kaksi sivua korjaus ehdotuksia. Opiskelija jälleen menettää yöunet ja raataa päättötyön parissa. Opiskelija saa korjattua virheet ja opettaja hyväksyy myös muutokset ja päättötyön. Tämän jälkeen päättötyö menee toiselle koulutusvastaavalle ja tarkistaa. Vastaava ei huomaa mitään virhettä. Päättötyö etenee kaikille(opiskelija, vastaavat ja vertaisarvioija) sähköpostilla luettavaksi, jossa on myös mukana linkki arviointilomakkeeseen. Arviointilomakkeiden täytettyä järjestelmä laskee keskiarvon ja antaa tulokset, jotka tarkastetaan vastaavan toimesta.
 
 
-## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
-
-
-
-## Sidosryhmäkuva (Stakeholder map)
-
+## Sidosryhmät ja profiilikuvaukset
 
 ![SidosryhmäKartta](https://i.imgur.com/oTG41Vw.png)
 
-## Asiakaspolku (Customer Journey)
+### Profiilikuvaus
+### Opiskelija
+Pertti Pallokala
 
+Pertti on 27-vuotias ahkera opiskelija, jolla on tulossa opiskelut päätökseen. Pertti kuitenkin on hyvin ahdistunut kun kaikki projektit pitäisi olla valmiita, mutta ei ole saanut mitään aikaiseksi.
+
+### Ohjaaja
+
+Antti Kuulakallo
+
+Antti on ollut samassa työssä jo 30-vuotta, eikä häntä kiinnosta mikään enään. Antti on jo miettimissä vain eläkettä, kuinka hän makaa auringon lämmössä palmun alla.
+
+### Vertaiarvoija
+
+Justus Hupiukko
+
+Justus on kunnon hupiukko eikä häntä kiinnosta tehdä mitään. Hupiukko on jo kuudennetta vuotta koulussa. Tykkää kyllä käydä opiskelija bileissä.
+
+### Hacekerman
+
+????? hacker
+
+Häntä ei edes tunnisteta internetissä. Kulkee salanimellä xXxsnipergodxXx. Häntä ei juurikaan pelätä, koska ainut mitä on onnistunut on kaataa minecraft serveri. Tästä kyllä nuorempi sukupolvi suuttui.
+
+### Koulutusvastaava
+
+Tuulikki Tammenterho
+
+Tuulikki on liian pirteä opettaja, jota kaikki vihaa. Tuulikki kuitenkin rakastaa työtään ja vetää kaikki yli innokkaasti.
+
+
+## Asiakaspolku
+
+![Asiakaspolku](http://i.imgur.com/eG2ibu1.png)
 
 
 ![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
