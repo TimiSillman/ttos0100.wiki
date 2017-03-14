@@ -102,10 +102,6 @@ Tuulikki on liian pirteä opettaja, jota kaikki vihaa. Tuulikki kuitenkin rakast
 ## Yleiset käyttötapaukset (General Use Cases)
 
 
-
-![](https://openclipart.org/image/800px/svg_to_png/28058/cfry-Use-Case.png&disposition=attachment)
-
-
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
 
@@ -170,10 +166,6 @@ Tuulikki on liian pirteä opettaja, jota kaikki vihaa. Tuulikki kuitenkin rakast
 
 ## Palvelu MockUp-prototyyppi
 
-
-
-
-![](https://openclipart.org/image/800px/svg_to_png/236916/1452485143.png&disposition=attachment)
 
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
