@@ -76,11 +76,26 @@ Tuulikki on liian pirteä opettaja, jota kaikki vihaa. Tuulikki kuitenkin rakast
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| GENREQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| GENREQ001 | Tieto on saatava sähköpostitse kaikille osallisina oleville | Viestintä | ?? | 
+| GENREQ002 | Kaikkien täytyy antaa arvio | Hallinta | ?? | 
+| GENREQ003 | Kaikki täytyy toimia sulavasti | Suorituskyky | ?? | 
+| GENREQ004 | Tiedot ei saa hukkua matkalla | Suorituskyky | ?? | 
+| GENREQ005 | Tiedot ei saa päätyä vääriin käsiin | Tietoturva | ?? | 
+| GENREQ006 | Ohjaajat ja vastaava voi hallita osallisia | Hallinta | ?? | 
+| GENREQ006 | Ohjaajalla ja vastaavalla täytyy olla opiskelijan tiedot nähtävissä | Hallinta | ?? | 
+| GENREQ006 | Opiskelija voi lähettää uuden päätötyön milloin vain | Hallinta | ?? | 
+| GENREQ006 | Opiskelija voi lähettää mistä vain uutta tietoa | Hallinta | ?? | 
+| GENREQ006 | Tunnistautumine opiskelijatunnuksilla | Tietoturva | ?? | 
+| GENREQ006 | Järjestelmä on saatavilla mistä vain | Hallinta | ?? | 
+| GENREQ006 |  |  | ?? | 
+| GENREQ006 |  |  | ?? | 
+| GENREQ006 |  |  | ?? | 
+| GENREQ006 |  |  | ?? | 
+| GENREQ006 |  |  | ?? | 
+| GENREQ006 |  |  | ?? | 
+| GENREQ006 |  |  | ?? | 
+
+
 
 
 
