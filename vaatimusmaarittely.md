@@ -91,13 +91,6 @@ Tuulikki on liian pirteä opettaja, jota kaikki vihaa. Tuulikki kuitenkin rakast
 | GENREQ006 | Järjestelmä on saatavilla mistä vain | Hallinta | ?? | 
 | GENREQ006 |  |  | ?? | 
 | GENREQ006 |  |  | ?? | 
-| GENREQ006 |  |  | ?? | 
-| GENREQ006 |  |  | ?? | 
-| GENREQ006 |  |  | ?? | 
-| GENREQ006 |  |  | ?? | 
-| GENREQ006 |  |  | ?? | 
-
-
 
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
