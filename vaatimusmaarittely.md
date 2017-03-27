@@ -76,7 +76,6 @@ Tuulikki on liian pirteä opettaja, jota kaikki vihaa. Tuulikki kuitenkin rakast
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-
 |:-:|:-:|:-:|:-:|
 | GENREQ001 | Tieto on saatava sähköpostitse kaikille osallisina oleville | Viestintä | ?? | 
 | GENREQ002 | Kaikkien täytyy antaa arvio | Hallinta | ?? | 
