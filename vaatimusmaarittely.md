@@ -71,43 +71,27 @@ Tuulikki on liian pirteä opettaja, jota kaikki vihaa. Tuulikki kuitenkin rakast
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
-## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
-
-
-
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| GENREQ001 | Tieto on saatava sähköpostitse kaikille osallisina oleville | Viestintä | ?? | 
-| GENREQ002 | Kaikkien täytyy antaa arvio | Hallinta | ?? | 
-| GENREQ003 | Kaikki täytyy toimia sulavasti | Suorituskyky | ?? | 
-| GENREQ004 | Tiedot ei saa hukkua matkalla | Suorituskyky | ?? | 
-| GENREQ005 | Tiedot ei saa päätyä vääriin käsiin | Tietoturva | ?? | 
-| GENREQ006 | Ohjaajat ja vastaava voi hallita osallisia | Hallinta | ?? | 
-| GENREQ006 | Ohjaajalla ja vastaavalla täytyy olla opiskelijan tiedot nähtävissä | Hallinta | ?? | 
-| GENREQ006 | Opiskelija voi lähettää uuden päätötyön milloin vain | Hallinta | ?? | 
-| GENREQ006 | Opiskelija voi lähettää mistä vain uutta tietoa | Hallinta | ?? | 
-| GENREQ006 | Tunnistautumine opiskelijatunnuksilla | Tietoturva | ?? | 
-| GENREQ006 | Järjestelmä on saatavilla mistä vain | Hallinta | ?? | 
-| GENREQ006 |  |  | ?? | 
-| GENREQ006 |  |  | ?? | 
 
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
-
-
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+
 |:-:|:-:|:-:|:-:|
-| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| GENREQ001 | Tieto on saatava sähköpostitse kaikille osallisina oleville | Viestintä | ?? | 
+| GENREQ002 | Kaikkien täytyy antaa arvio | Hallinta | ?? | 
+| GENREQ006 | Opiskelija voi lähettää uuden päätötyön milloin vain | Hallinta | ?? | 
+| GENREQ006 | Opiskelija voi lähettää mistä vain uutta tietoa | Hallinta | ?? | 
+| GENREQ006 | Ohjaajat ja vastaava voi hallita osallisia | Hallinta | ?? | 
+| GENREQ006 | Ohjaajalla ja vastaavalla täytyy olla opiskelijan tiedot nähtävissä | Hallinta | ?? | 
+
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
+| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+|:-:|:-:|:-:|:-:|
+| GENREQ006 | Järjestelmä on saatavilla mistä vain | Hallinta | ?? | 
 
 ### Suorituskyky? (Performance)
 
@@ -115,9 +99,8 @@ Tuulikki on liian pirteä opettaja, jota kaikki vihaa. Tuulikki kuitenkin rakast
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
+| GENREQ003 | Kaikki täytyy toimia sulavasti | Suorituskyky | ?? | 
+| GENREQ004 | Tiedot ei saa hukkua matkalla | Suorituskyky | ?? | 
 
 ### Luotettavuus?
 
@@ -135,25 +118,8 @@ Tuulikki on liian pirteä opettaja, jota kaikki vihaa. Tuulikki kuitenkin rakast
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-
-### Käytettävyys
-
-
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-
+| GENREQ006 | Tunnistautumine opiskelijatunnuksilla | Tietoturva | ?? | 
+| GENREQ005 | Tiedot ei saa päätyä vääriin käsiin | Tietoturva | ?? | 
 
 ## Palvelu MockUp-prototyyppi
 
