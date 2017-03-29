@@ -1,4 +1,4 @@
-### Use case 2
+## Use case 2
 
 ![Use case2](http://i.imgur.com/0ETksZC.png)
 
