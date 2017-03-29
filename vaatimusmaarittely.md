@@ -44,6 +44,8 @@ Opiskelija aloittaa päättötyön ja alkaa työstämään raporttia jonka hän 
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
+![Use case1](http://i.imgur.com/90Zuc6z.png)
+
 [use case 1](Use-case-1)
 
 [use case 2](Use-case-2)
