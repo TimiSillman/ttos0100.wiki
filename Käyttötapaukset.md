@@ -1,6 +1,6 @@
 ### Use case 1
 
-![Use case1](http://i.imgur.com/xcIWCuu.png)
+![Use case1](http://i.imgur.com/90Zuc6z.png)
 
 Kyseisessä tapauksessa opiskelija on juuri saanut työn tehtyä ja aikoo lähettää työn järjestelmään
 
