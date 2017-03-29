@@ -35,7 +35,9 @@ Opiskelija aloittaa päättötyön ja alkaa työstämään raporttia jonka hän 
 ![SidosryhmäKartta](https://i.imgur.com/oTG41Vw.png)
 
 ### Profiilikuvaus
-[a link](/Profiilit.md)
+
+[a link](Profiilit.md)
+
 ## Asiakaspolku
 
 ![Asiakaspolku](http://i.imgur.com/eG2ibu1.png)
