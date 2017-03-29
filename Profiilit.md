@@ -25,11 +25,15 @@ Justus on kunnon hupiukko eikä häntä kiinnosta tehdä mitään. Hupiukko on j
 
 ????? hacker
 
+![Hacker](https://images.8tracks.com/cover/i/009/341/954/44854-7887.jpg?rect=0,0,500,500&q=98&fm=jpg&fit=max)
+
 Häntä ei edes tunnisteta internetissä. Kulkee salanimellä xXxsnipergodxXx. Häntä ei juurikaan pelätä, koska ainut mitä on onnistunut on kaataa minecraft serveri. Tästä kyllä nuorempi sukupolvi suuttui.
 
 ### Koulutusvastaava
 
 Tuulikki Tammenterho
+
+![tuulikki](https://fishofgold.files.wordpress.com/2016/04/jetbear-mnrart.gif?w=376)
 
 Tuulikki on liian pirteä opettaja, jota kaikki vihaa. Tuulikki kuitenkin rakastaa työtään ja vetää kaikki yli innokkaasti.
 
