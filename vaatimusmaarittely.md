@@ -48,6 +48,8 @@ Opiskelija aloittaa päättötyön ja alkaa työstämään raporttia jonka hän 
 
 [use case 1](Use-case-1)
 
+![Use case2](http://i.imgur.com/ZgZpbHu.png)
+
 [use case 2](Use-case-2)
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
