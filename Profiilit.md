@@ -9,7 +9,7 @@ Pertti on 27-vuotias ahkera opiskelija, jolla on tulossa opiskelut päätökseen
 
 Antti Kuulakallo
 
-![antti](http://i.imgur.com/cfba9mG.png)
+![antti](http://i.imgur.com/cfba9mG.png =100x)
 
 Antti on ollut samassa työssä jo 30-vuotta, eikä häntä kiinnosta mikään enään. Antti on jo miettimissä vain eläkettä, kuinka hän makaa auringon lämmössä palmun alla.
 
