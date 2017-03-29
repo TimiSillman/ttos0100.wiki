@@ -22,10 +22,3 @@ Tiedonsiirrossa voi tulla ongelma josta täytyy tulla ilmoitus. Kirjautumisessa 
 Lopputulos:
 
 Työ on hyväksytty
-
-
-### Use case 2
-
-![Use case2](http://i.imgur.com/ZgZpbHu.png)
-
-Tapauksessa työ palautetaa kerran vielä opiskelijalle jonka jälkeen menee arvosteluun
