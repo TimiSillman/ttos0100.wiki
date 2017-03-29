@@ -6,6 +6,6 @@ Kyseisessä tapauksessa opiskelija on juuri saanut työn tehtyä ja aikoo lähet
 
 ### Use case 2
 
-![Use case1](http://i.imgur.com/PPnpdZZ.png)
+![Use case2](http://imgur.com/ZgZpbHu)
 
 Tapauksessa työ palautetaa kerran vielä opiskelijalle jonka jälkeen menee arvosteluun
