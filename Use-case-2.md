@@ -2,7 +2,7 @@
 
 ![Use case2](http://i.imgur.com/0ETksZC.png)
 
-Rooli 1: Vertaisarvioija. R-Oikeudet
+Rooli 1: Opiskelija. R-Oikeudet
 
 Rooli 2: Arvotelijat. RW-Oikeudet
 
