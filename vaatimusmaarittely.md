@@ -44,7 +44,9 @@ Opiskelija aloittaa päättötyön ja alkaa työstämään raporttia jonka hän 
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
-[Käyttötapaukset](Käyttötapaukset)
+[use case 1](Use case 1)
+[use case 2](Use case 2)
+
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
