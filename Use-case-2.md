@@ -14,7 +14,7 @@ Järjestelmä merkitsee annetun arvosanan.
 
 Poikkeus:
 
-Arvosana ei välttämättä rekisteröidy, joten ilmoitettava tästä heti.
+Arvosana ei välttämättä rekisteröidy, joten ilmoitettava tästä heti. Yhteys voi katketa joten keskeytetään istunto ja ilmoitetaan tästä.
 
 Lopputulos:
 
