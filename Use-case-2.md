@@ -1,24 +1,21 @@
 ### Use case 2
 
-![Use case2](http://i.imgur.com/ZgZpbHu.png)
+![Use case2](http://i.imgur.com/0ETksZC.png)
 
-Rooli 1 Oppilas. RW-Oikeudet
+Rooli 1: Vertaisarvioija. R-Oikeudet
 
-Rooli 2 Arvostelija. RW-Oikeudet
+Rooli 2: Arvotelijat. RW-Oikeudet
 
 Ehdot
 
-Opiskelija lähettää työn hyväksyttäväksi ja arvostelija saa heti tiedon tästä.
+Työ on valmis ja hyväskytty ja vaatii vain arvostelut. Arvostelijat lukevat työn ja antavat arvosanat.
 
-1. Oppilas lataa opinnäytetyön
-2. Oppilas kuittaa ladatuksi
-3. Järjestelmä ilmoittaa arvostelijalle opinnäytetyöstä
-4. Arvostelija kuittaa saaneensa arvostelua varten opinnäytetyön
+Järjestelmä merkitsee annetun arvosanan.
 
-Poikkeuksia:
+Poikkeus:
 
-Tiedonsiirrossa voi tulla ongelma josta täytyy tulla ilmoitus. Kirjautumisessa palveluun voi tulla ongelmia joten kehotetaan tarkistamaan tunnukset.
+Arvosana ei välttämättä rekisteröidy, joten ilmoitettava tästä heti.
 
 Lopputulos:
 
-Työ on hyväksytty
+Opiskelija saa arvosanan työlleen.
