@@ -71,6 +71,13 @@ Tuulikki on liian pirteä opettaja, jota kaikki vihaa. Tuulikki kuitenkin rakast
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
+### Use case 1
+![Use case1](http://i.imgur.com/xcIWCuu.png)
+
+### Use case 2
+
+![Use case1](http://i.imgur.com/PPnpdZZ.png)
+
 
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
