@@ -36,7 +36,7 @@ Opiskelija aloittaa päättötyön ja alkaa työstämään raporttia jonka hän 
 
 ### Profiilikuvaus
 
-[a link](Profiilit)
+[Profiilikuvaukset](Profiilit)
 
 ## Asiakaspolku
 
@@ -44,15 +44,7 @@ Opiskelija aloittaa päättötyön ja alkaa työstämään raporttia jonka hän 
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
-### Use case 1
-![Use case1](http://i.imgur.com/xcIWCuu.png)
-
-### Use case 2
-
-![Use case1](http://i.imgur.com/PPnpdZZ.png)
-
-
-
+[Käyttötapaukset](Käyttötapaukset)
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
