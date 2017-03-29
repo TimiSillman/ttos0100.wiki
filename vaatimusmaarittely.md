@@ -36,7 +36,7 @@ Opiskelija aloittaa päättötyön ja alkaa työstämään raporttia jonka hän 
 
 ### Profiilikuvaus
 
-[a link](Profiilit.md)
+[a link](Profiilit)
 
 ## Asiakaspolku
 
