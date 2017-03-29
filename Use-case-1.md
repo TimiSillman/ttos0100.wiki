@@ -1,6 +1,6 @@
 ### Use case 1
 
-![Use case1](http://i.imgur.com/90Zuc6z.png)
+![Use case1](http://i.imgur.com/0eLKhOU.png)
 
 Rooli 1 Oppilas. RW-Oikeudet
 
